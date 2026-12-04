@@ -1,7 +1,6 @@
 # aws-iam-attack-paths
 
-Week 9 of the security engineer bootcamp: AWS identity attack paths, found by
-hand and then closed.
+AWS identity attack paths, found by hand and then closed.
 
 I worked three training targets — flaws.cloud, flaws2.cloud, and the CloudGoat
 `iam_privesc_by_rollback` scenario — and for each finding wrote the
